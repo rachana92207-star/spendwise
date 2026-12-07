@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS</title>
+  </head>
+  <body>
+    <h3>count: <span id="counter">0</span></h3>
+    <button type="button" id="btn">counter</button>
+    <script>
+      let count = 0;
+      let button = document.querySelector("#btn");
+      let counter = document.querySelector
+      ("#counter");
+      button.addEventListener("click", () => {
+        count++;
+        console.log(count);
+        counter.textContent = count;
+      });
+    </script>
+  </body>
+</html>
